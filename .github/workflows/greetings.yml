@@ -1,6 +1,13 @@
 name: Greetings
 
-on: [pull_request]
+# Uses `pull_request_target` so the GITHUB_TOKEN can comment on fork PRs
+# (`pull_request` gives fork PRs a read-only token). This is safe because the
+# job never checks out or runs code from the PR. Do not add a checkout step.
+on: [pull_request_target]
+
+permissions:
+  pull-requests: write
+  issues: write
 
 jobs:
   greeting:
