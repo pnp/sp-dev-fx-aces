@@ -73,8 +73,7 @@
           },
           "thumbnails": {
               "type": "array",
-              "items": [
-                  {
+              "items": {
                       "type": "object",
                       "properties": {
                           "type": {
@@ -143,13 +142,11 @@
                           "order",
                           "alt"
                       ]
-                  }
-              ]
+              }
           },
           "authors": {
               "type": "array",
-              "items": [
-                  {
+              "items": {
                       "type": "object",
                       "properties": {
                           "gitHubAccount": {
@@ -166,13 +163,11 @@
                       "required": [
                           "gitHubAccount"
                       ]
-                  }
-              ]
+              }
           },
           "references": {
               "type": "array",
-              "items": [
-                  {
+              "items": {
                       "type": "object",
                       "properties": {
                           "name": {
@@ -189,8 +184,7 @@
                           "name",
                           "url"
                       ]
-                  }
-              ]
+              }
           }
       },
       "required": [

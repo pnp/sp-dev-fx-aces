@@ -1,0 +1,13 @@
+{
+  "name": "ace-sample-validation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test validate-samples.test.mjs",
+    "validate:samples": "node validate-samples.mjs"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  }
+}
