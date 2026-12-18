@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "copilot-prompt-tips-adaptive-card-extension": {
+      "components": [
+        {
+          "entrypoint": "./lib/adaptiveCardExtensions/copilotPromptTips/CopilotPromptTipsAdaptiveCardExtension.js",
+          "manifest": "./src/adaptiveCardExtensions/copilotPromptTips/CopilotPromptTipsAdaptiveCardExtension.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CopilotPromptTipsAdaptiveCardExtensionStrings": "lib/adaptiveCardExtensions/copilotPromptTips/loc/{locale}.js"
+  }
+}

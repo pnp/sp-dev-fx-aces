@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "primary-text-copilot-prompt-tips-client-side-solution",
+    "id": "5aa6b4ea-3276-4e37-86ef-fcc4eba7f6f4",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Elliot Margot",
+      "websiteUrl": "https://www.e-margot.ch",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Copilot prompt of the day for a Viva Connections dashboard, from a SharePoint list."
+      },
+      "longDescription": {
+        "default": "Shows one Copilot prompt tip a day on a Viva Connections dashboard card, read from a SharePoint list the adoption team maintains. The quick view shows the full prompt, why it works, and lets people browse the other tips."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Copilot Prompt Tips Adaptive Card Extension",
+        "description": "Activates the Copilot Prompt Tips Adaptive Card Extension.",
+        "id": "1c5c811f-9aa0-4bd4-8b83-f8460591019c",
+        "version": "1.0.0.0",
+        "componentIds": [
+          "1c5c811f-9aa0-4bd4-8b83-f8460591019c"
+        ]
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/primary-text-copilot-prompt-tips.sppkg"
+  }
+}

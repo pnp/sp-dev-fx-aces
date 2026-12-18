@@ -1,0 +1,16 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "environment": "spo",
+    "version": "1.23.2",
+    "libraryName": "primary-text-copilot-prompt-tips",
+    "libraryId": "5aa6b4ea-3276-4e37-86ef-fcc4eba7f6f4",
+    "packageManager": "npm",
+    "isDomainIsolated": false,
+    "componentType": "adaptiveCardExtension",
+    "aceTemplateType": "PrimaryText",
+    "useGulp": false,
+    "nodeVersion": "22.14.0"
+  }
+}

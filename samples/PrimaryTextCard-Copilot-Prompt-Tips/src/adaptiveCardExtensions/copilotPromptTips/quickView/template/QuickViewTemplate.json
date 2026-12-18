@@ -1,0 +1,114 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "ColumnSet",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "${title}",
+              "size": "Large",
+              "weight": "Bolder",
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "${category}",
+              "isSubtle": true,
+              "spacing": "None",
+              "wrap": true,
+              "$when": "${category != ''}"
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "auto",
+          "verticalContentAlignment": "Top",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "${position}",
+              "isSubtle": true,
+              "horizontalAlignment": "Right"
+            },
+            {
+              "type": "TextBlock",
+              "text": "${strings.todayLabel}",
+              "color": "Accent",
+              "size": "Small",
+              "weight": "Bolder",
+              "spacing": "None",
+              "horizontalAlignment": "Right",
+              "$when": "${isToday}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "${strings.promptLabel}",
+      "weight": "Bolder",
+      "spacing": "Large"
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "bleed": false,
+      "spacing": "Small",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "${prompt}",
+          "wrap": true
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "${strings.copyHint}",
+      "isSubtle": true,
+      "size": "Small",
+      "spacing": "Small",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "${strings.whyLabel}",
+      "weight": "Bolder",
+      "spacing": "Large",
+      "$when": "${whyItWorks != ''}"
+    },
+    {
+      "type": "TextBlock",
+      "text": "${whyItWorks}",
+      "wrap": true,
+      "spacing": "Small",
+      "$when": "${whyItWorks != ''}"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "${strings.previous}",
+      "data": { "id": "previous" }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "${strings.next}",
+      "data": { "id": "next" }
+    },
+    {
+      "type": "Action.OpenUrl",
+      "title": "${strings.openCopilot}",
+      "url": "${copilotUrl}"
+    }
+  ]
+}
