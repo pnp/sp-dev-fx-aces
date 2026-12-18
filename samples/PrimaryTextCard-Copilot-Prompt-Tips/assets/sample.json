@@ -1,6 +1,6 @@
 [
   {
-    "name": "pnp-sp-dev-fx-aces-primarytextcard-copilot-prompt-tips",
+    "name": "pnp-sp-fx-aces-primarytextcard-copilot-prompt-tips",
     "source": "pnp",
     "title": "Copilot Prompt Tips",
     "shortDescription": "Viva Connections card that shows one Copilot prompt tip a day from a SharePoint list, with a quick view to read the full prompt, see why it works, browse the other tips and open Copilot.",
