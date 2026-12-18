@@ -1951,7 +1951,7 @@
     ]
   },
   {
-    "name": "pnp-sp-fx-aces-internship",
+    "name": "pnp-sp-fx-aces-library-loans",
     "source": "pnp",
     "title": "Library Loans ACE",
     "shortDescription": "This sample shows how to build an ACE with a card view and quick view to check pending library loans and their due dates.",
