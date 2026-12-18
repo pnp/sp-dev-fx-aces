@@ -21,7 +21,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.15.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -79,7 +79,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -188,7 +188,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.20.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -308,7 +308,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -366,7 +366,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -425,7 +425,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -542,7 +542,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.15.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -601,7 +601,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.15.0"
+        "value": "1.15.0-rc.0"
       }
     ],
     "thumbnails": [
@@ -665,7 +665,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.15.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -715,7 +715,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -992,7 +992,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.20.0-beta.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1056,7 +1056,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.19.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1193,7 +1193,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.19.beta0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1258,7 +1258,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.18.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1335,7 +1335,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1385,7 +1385,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1435,7 +1435,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.18.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1554,7 +1554,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.20.0-rc1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1624,7 +1624,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.18.0"
+        "value": "1.20.0"
       }
     ],
     "thumbnails": [
@@ -1674,7 +1674,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.21.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1744,7 +1744,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.20.0-rc1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1802,7 +1802,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.15.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1862,7 +1862,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1912,7 +1912,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -1972,7 +1972,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -2022,7 +2022,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -2081,7 +2081,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.21.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -2197,7 +2197,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -2262,7 +2262,7 @@
       {
         "type": "image",
         "order": 100,
-        "url": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-PropotePage/assets/card-preview.png",
+        "url": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-PromotePages/assets/card-preview.png",
         "alt": "Preview"
       }
     ],
@@ -2373,7 +2373,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -2433,7 +2433,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -2483,14 +2483,14 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
       {
         "type": "image",
         "order": 100,
-        "url": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImaceCard-TodaysLunch/assets/preview.gif",
+        "url": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-TodaysLunch/assets/preview.gif",
         "alt": "Today's Lunch ACE"
       }
     ],
@@ -2533,7 +2533,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -2630,7 +2630,7 @@
       "This solution shows how to show the current time for different timezones using an Adaptive Card Extension. The ACE shows the local time in the card and shows the current time in different timezones (America, Europe, Asia and Australia) in the quick view."
     ],
     "creationDateTime": "2024-02-03",
-    "updateDateTime": "2024-01-21",
+    "updateDateTime": "2026-09-01",
     "products": [
       "SharePoint",
       "Viva"
@@ -2706,7 +2706,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.14.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -2749,7 +2749,7 @@
     "source": "pnp",
     "title": "Adaptive Card Extension Sales Order Example",
     "shortDescription": "This Adaptive Card Extension allows user  list and Search Data (Sales Orders) using Microsoft Graph Connector.",
-    "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ImageCard-Sales-Orders",
+    "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ImageCard-sales-orders",
     "longDescription": [
       "This ACE, uses  Microsoft Graph Connector to get data of Sales Order, To run this sample you need to create a Microsoft Graph Connector with IBMDB2."
     ],
@@ -2766,14 +2766,14 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.18.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
       {
         "type": "image",
         "order": 100,
-        "url": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-Sales-Orders/assets/SalesOrders.png",
+        "url": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-sales-orders/assets/SalesOrders.png",
         "alt": "Preview"
       }
     ],
@@ -2825,7 +2825,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.18.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3046,7 +3046,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.20.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3105,7 +3105,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.15.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3283,7 +3283,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3332,7 +3332,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.14.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3512,7 +3512,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3562,7 +3562,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3631,7 +3631,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3689,7 +3689,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.14.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3737,7 +3737,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3804,7 +3804,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.14.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3907,7 +3907,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3955,7 +3955,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.14.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -3992,6 +3992,56 @@
     ]
   },
   {
+    "name": "pnp-sp-fx-aces-primarytextcard-newsfeed",
+    "source": "pnp",
+    "title": "News Adaptive Card Extension",
+    "shortDescription": "Shows a count of SharePoint news articles in the last 30 days and a quick view of those articles.",
+    "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/PrimaryTextCard-NewsFeed",
+    "longDescription": [
+      "Shows a count of SharePoint news articles in the last 30 days and a quick view of those articles."
+    ],
+    "creationDateTime": "2022-04-26",
+    "updateDateTime": "2026-08-11",
+    "products": [
+      "SharePoint",
+      "Viva"
+    ],
+    "metadata": [
+      {
+        "key": "CLIENT-SIDE-DEV",
+        "value": "TypeScript"
+      },
+      {
+        "key": "SPFX-VERSION",
+        "value": "1.23.0"
+      }
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/PrimaryTextCard-NewsFeed/assets/Screenshot-2022-04-27-095421.png",
+        "alt": "News Feed Card showing the last 30 days' article count beside a quick view listing SharePoint news."
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "techienickb",
+        "pictureUrl": "https://github.com/techienickb.png",
+        "name": "Nick Brown",
+        "company": "Jisc",
+        "twitter": "teckienickb"
+      }
+    ],
+    "references": [
+      {
+        "name": "Viva Connections Extensibility guidance",
+        "description": "Adaptive Card Extensions are client-side components that run in the context of a SharePoint page.",
+        "url": "https://aka.ms/viva/connections/extensibility"
+      }
+    ]
+  },
+  {
     "name": "pnp-sp-fx-aces-peopledetails",
     "source": "pnp",
     "title": "People Details",
@@ -4013,7 +4063,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.1"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4081,7 +4131,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.13.0-beta.20"
       }
     ],
     "thumbnails": [
@@ -4131,7 +4181,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.14.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4189,7 +4239,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.16.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4247,7 +4297,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4358,7 +4408,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.15.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4414,7 +4464,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.17.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4474,7 +4524,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4609,7 +4659,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.1"
+        "value": "1.14.0"
       }
     ],
     "thumbnails": [
@@ -4667,7 +4717,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.18.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4738,7 +4788,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.13.0"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -4788,7 +4838,7 @@
       },
       {
         "key": "SPFX-VERSION",
-        "value": "1.18.2"
+        "value": "1.23.0"
       }
     ],
     "thumbnails": [
@@ -5011,7 +5061,7 @@
     "shortDescription": "Starting point on building LOB API connected ACE extension for Microsoft Viva",
     "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/scenarios/ace-lob",
     "longDescription": [
-      ""
+      "Starting point on building LOB API connected ACE extension for Microsoft Viva"
     ],
     "creationDateTime": "2021-06-10",
     "updateDateTime": "2022-12-09",
@@ -5059,7 +5109,7 @@
     "shortDescription": "Starting point on building Microsoft Graph connected ACE extension for Microsoft Viva",
     "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/scenarios/ace-microsoftgraph",
     "longDescription": [
-      ""
+      "Starting point on building Microsoft Graph connected ACE extension for Microsoft Viva"
     ],
     "creationDateTime": "2021-06-10",
     "updateDateTime": "2022-12-09",
