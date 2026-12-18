@@ -100,6 +100,20 @@ When you submit a new sample, please follow these guidelines:
 * You can include animated images (such as `.gif` files), but you must provide at least one static `.png` file
   * There is no need to include the steps where you find your ace and add it to a page. Just get to the good stuff!
 
+### Automated metadata validation
+
+The **Sample validation** workflow validates every existing `samples/*/assets/sample.json` and `scenarios/*/assets/sample.json` against the [metadata schema](../templates/metadata-schema.json), including dates and every author, thumbnail, and reference. Metadata files must contain a non-empty array, and sample names must be unique across both folders.
+
+The workflow runs on metadata and validator changes in pull requests and pushes to `main`, and can also be started manually. It uses a read-only token on Ubuntu, does not execute sample build scripts, and does not require secrets, an AI model, or an external validation service. Errors are reported in the workflow logs rather than posted as PR comments. Sample compilation remains in the separate **Build sample PR** workflow.
+
+To run the same checks locally with Node.js 22 or later:
+
+```shell
+npm --prefix .github/scripts ci --ignore-scripts
+npm --prefix .github/scripts test
+npm --prefix .github/scripts run validate:samples
+```
+
 ## Submitting Pull Requests
 
 > If you aren't familiar with how to contribute to open-source repositories using GitHub, or if you find the instructions on this page confusing, [sign up](https://forms.office.com/Pages/ResponsePage.aspx?id=KtIy2vgLW0SOgZbwvQuRaXDXyCl9DkBHq4A2OG7uLpdUREZVRDVYUUJLT1VNRDM4SjhGMlpUNzBORy4u) for one of our [Sharing is Caring](https://pnp.github.io/sharing-is-caring/#pnp-sic-events) events. It's completely free, and we'll guide you through the process.
