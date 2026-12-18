@@ -3161,6 +3161,59 @@
     ]
   },
   {
+    "name": "pnp-sp-fx-aces-primarytextcard-copilot-prompt-tips",
+    "source": "pnp",
+    "title": "Copilot Prompt Tips",
+    "shortDescription": "Viva Connections card that shows one Copilot prompt tip a day from a SharePoint list, with a quick view to read the full prompt, see why it works, browse the other tips and open Copilot.",
+    "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/PrimaryTextCard-Copilot-Prompt-Tips",
+    "longDescription": [
+      "Adoption teams keep Copilot prompt tips in a SharePoint list; the card picks the tip of the day from the local calendar date so everyone sees the same one, and the quick view shows the full prompt, why it works, Previous and Next buttons and a link to open Copilot. It reads the list with the signed-in user's permissions, so no app registration is needed, and it ships with seven sample tips so it works before the list exists."
+    ],
+    "creationDateTime": "2026-12-18",
+    "updateDateTime": "2026-12-18",
+    "products": [
+      "SharePoint",
+      "Viva"
+    ],
+    "metadata": [
+      {
+        "key": "CLIENT-SIDE-DEV",
+        "value": "TypeScript"
+      },
+      {
+        "key": "SPFX-VERSION",
+        "value": "1.23.2"
+      }
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/sp-dev-fx-aces/raw/main/samples/PrimaryTextCard-Copilot-Prompt-Tips/assets/preview.png",
+        "alt": "Copilot Prompt Tips card and quick view"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "OwnOptic",
+        "pictureUrl": "https://github.com/OwnOptic.png",
+        "name": "Elliot Margot"
+      }
+    ],
+    "references": [
+      {
+        "name": "Viva Connections Extensibility guidance",
+        "description": "Adaptive Card Extensions are client-side components that run in the context of a SharePoint page.",
+        "url": "https://aka.ms/viva/connections/extensibility"
+      },
+      {
+        "name": "Migrate Adaptive Card Extensions to SharePoint Framework v1.18",
+        "description": "The component card views used by this sample.",
+        "url": "https://learn.microsoft.com/sharepoint/dev/spfx/viva/get-started/migrate-to-spfx-1-18"
+      }
+    ]
+  },
+  {
     "name": "pnp-sp-fx-aces-covid-indicator",
     "source": "pnp",
     "title": "COVID-19 Indicator",
